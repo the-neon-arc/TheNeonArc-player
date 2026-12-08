@@ -8,6 +8,31 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.5 — 2026-12-08
+
+**Five more sources, and the player changes that took to get them.**
+
+- **EmbedBandit** (1080p, multi-language), **VidCore** (4K), **VidLux** (4K), **Viduki**
+  (1080p, films) and **EmbedMaster** now appear in the source list. They had been hidden since
+  the first TV check in December; rechecked on the TV, they play.
+- **Sources that hand their page to their own player work again.** Some embeds redirect to a
+  player address that carries no title id, and the app was treating that as an ad trying to
+  take the screen. It now tells the two apart by the shape of the redirect, which is what
+  brought EmbedMaster back.
+- **A blocked player library no longer kills a source.** Several embeds load their video player
+  from a shared code CDN rather than shipping their own; those were being blocked, so the page
+  sat there and never asked for a stream. Viduki came back from this, including past the VPN
+  check that used to stop it.
+- **More play buttons are pressed for you.** A source that waits on a click to start now works
+  whether it uses video.js, Plyr, Fluid Player or its own button, not only the two the app knew.
+- **Addresses that had moved** are corrected (VidAPI, Frembed, VidBolt), and **RiveStream has
+  been dropped** — its domains no longer exist.
+- The twelve sources that still produce nothing on this TV stay hidden, each with a note saying
+  what was seen, and can be turned back on in one line if a site starts working.
+- **The phone, Mac and iPhone clients get the same source list** and the same two player fixes,
+  and move to 1.5 with the TV app so the four versions line up. The INFO panel stays
+  TV-only — it exists for the remote's INFO key, which the other clients do not have.
+
 ## 1.4 — 2026-12-08
 
 **New: an INFO panel on the Home feed.**
