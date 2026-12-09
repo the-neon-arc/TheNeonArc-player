@@ -30,8 +30,13 @@ Dates are the day the build was cut.
 - The twelve sources that still produce nothing on this TV stay hidden, each with a note saying
   what was seen, and can be turned back on in one line if a site starts working.
 - **The phone, Mac and iPhone clients get the same source list** and the same two player fixes,
-  and move to 1.5 with the TV app so the four versions line up. The INFO panel stays
-  TV-only — it exists for the remote's INFO key, which the other clients do not have.
+  and move to 1.5 with the TV app so the versions line up. The INFO panel stays TV-only —
+  it exists for the remote's INFO key, which the other clients do not have.
+- **There is now a Windows client**, in `windows/`: an Electron app with the same catalogue,
+  the same blocking and the same player behaviour, as an installer and a portable .exe. The
+  portable copy keeps its profiles beside itself, so it can run from a USB stick without
+  writing to the PC. Its source list and its play-button fix are generated from the TV app's
+  own files at build time, so the two cannot drift apart.
 
 ## 1.4 — 2026-12-08
 
