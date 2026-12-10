@@ -8,6 +8,22 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.7 — 2026-12-10
+
+**A Categories tab everywhere, and subtitle timing that is easier to get right.**
+
+- **Categories on Mac, iPhone and Windows** — the TV's Categories page (Movies or Series,
+  Popular / Top rated / Newest, genres plus Anime, Korean, K-dramas, Indian, Spanish and French)
+  is now a tab on every client. Kids profiles see the family categories only.
+- **Subtitles can move up to ten minutes** either way (was 30 seconds on the TV, 60 elsewhere),
+  for a track cut from another release.
+- **Sooner and later, not plus and minus.** The timing reads "1.5 s later", "2 min sooner" or
+  "in sync". On the TV, ◀ shows lines sooner and ▶ later; on the Mac G and H, on Windows `,` and
+  `.`, and the subtitle menus have Sooner / Later, 5 s steps and Back in sync.
+- **Hold to go faster**: a held key moves a quarter second at a time, then 1 s, then 5 s.
+
+---
+
 ## 1.6 — 2026-12-10
 
 **Updates arrive inside the app.**
