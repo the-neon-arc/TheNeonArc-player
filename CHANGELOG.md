@@ -8,6 +8,28 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.6 — 2026-12-10
+
+**Updates arrive inside the app.**
+
+- **Every client checks for new versions by itself** — the TV, phone, Mac, iPhone and Windows
+  apps look at this project's GitHub releases shortly after they open (at most twice a day) and
+  offer a new version once, with its notes. **Later** waits for the next one.
+- **Settings → Updates** shows the version you have, checks now, installs, and can turn the
+  automatic check off.
+- **Installing is one step.** On Android TV and phones the app downloads the APK and opens the
+  system installer; the first time it asks to allow The Neon Arc to install apps, then carries on
+  by itself. The Mac app swaps itself in and reopens; Windows runs the new installer silently and
+  reopens (the portable copy replaces its own .exe). The iPhone app opens the release page.
+- After an update the app says "Updated to version 1.6". On newer Android versions the app may
+  stay closed after updating: open it again from the home screen.
+
+From 1.6 on, the files in each release must keep their names (`TheNeonArc-X.Y.apk`,
+`TheNeonArc-Phone-X.Y.apk`, `TheNeonArc-X.Y-mac.zip`, `TheNeonArc-X.Y-win-x64-setup.exe`,
+`TheNeonArc-X.Y-win-portable.exe`): the apps find their file by name.
+
+---
+
 ## 1.5 — 2026-12-08
 
 **Five more sources, and the player changes that took to get them.**
