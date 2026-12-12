@@ -8,6 +8,30 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.8 — 2026-12-12
+
+**Skip intro, recap and credits; the next episode starts as the credits begin.**
+
+- **Skip intro, Skip recap, Skip credits** on every client, from IntroDB's community timestamps
+  (introdb.app) for episodes and films. A white button bottom right offers each while it plays:
+  OK skips on the TV, S on the Mac, Enter on Windows; ▼ hides it. Skip credits lands on a scene
+  after them when there is one. On the TV, a show's intro you skip by hand is still learned for
+  episodes IntroDB doesn't know.
+- **Up next counts down 5 seconds and starts the next episode as the credits begin**, when the
+  episode's credits are known, instead of after them. Without, it still counts 10 seconds at the
+  very end. The Mac and Windows apps also start the next episode at the credits.
+- **"Resume or start over?"** Opening something you stopped part-way holds it paused and asks.
+  New on the Mac, iPhone and Windows (Return / Space resumes, S starts over); the TV had it.
+- **Subtitles line themselves up** on the TV: it listens to the dialogue and matches it to the
+  subtitle text, so a track from another release falls into place by itself after about a
+  minute. Moving them by hand stops it. The speech model (31–51 MB) downloads on first use.
+- **First-time setup:** the guided sign-up browser is gone; keys are entered by you (or sent from
+  a phone) and checked as before. A key sent from the phone that passes now moves on by itself.
+
+Contains data from IntroDB (introdb.app), available under the ODbL.
+
+---
+
 ## 1.7 — 2026-12-10
 
 **A Categories tab everywhere, and subtitle timing that is easier to get right.**
