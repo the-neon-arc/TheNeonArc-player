@@ -8,6 +8,21 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.9 — 2026-12-13
+
+**Subtitle sync works in any subtitle language, and corrects frame-rate drift.**
+
+- **Subtitles in a language the film isn't spoken in now sync too** (Czech or Slovak on an
+  English film, for example), on the TV and the Android phone. It listens in the spoken language, lines that language's
+  subtitles up with the speech, then carries the timing over to yours. Before, it listened in
+  the subtitle language and found nothing, and languages without a speech model, such as
+  Slovak, were never synced.
+- **Frame-rate differences:** besides 23.976 ↔ 25 fps, sync now corrects 24 ↔ 25 and the small
+  23.976 ↔ 24 mismatch (about 7 s over a two-hour film). For the small one, it checks the
+  timing again about 20 minutes in ("Checking subtitle timing") and corrects it only if it
+  has drifted.
+- No changes on the Mac, iPhone or Windows; they move to 1.9 to stay in step.
+
 ## 1.8 — 2026-12-12
 
 **Skip intro, recap and credits; the next episode starts as the credits begin.**
