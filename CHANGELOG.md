@@ -8,6 +8,42 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.11 — 2026-12-20
+
+**Up next waits for OK, and the next episode starts when this one ends.**
+
+- **No more countdown on Up next.** The card appears as the credits begin when IntroDB knows
+  where they start, otherwise three minutes before the end. OK plays the next episode, ▼ hides
+  the card, and when the episode ends the next one starts on its own (after three episodes in a
+  row with no key pressed, "Are you still watching?" comes first, as before).
+- **No more episodes cut three minutes short.** Taking Up next by hand used to be saved as where
+  the show's credits start, so taking it the moment it appeared made that TV count down from
+  3:05 left on every episode. Nothing is learned that way any more, and old saved points are
+  ignored.
+- **Holding OK on a series in History** opens its episode list again without playing the episode
+  it lands on.
+- Android TV only: the phone, Mac, iPhone and Windows apps stay on 1.9.
+
+---
+
+## 1.10 — 2026-12-19
+
+**Cast to the TV: AirPlay and DLNA receivers.**
+
+- **A new Cast tab** switches on an AirPlay receiver (iPhone, iPad and Mac: mirroring, video and
+  music) and a DLNA receiver (Android cast apps, Windows "Cast to device"). Nothing listens until
+  you switch one on.
+- **Casts open in the app's own look**: the film player's controls for video, a music screen with
+  cover and track, and a large code when AirPlay asks for one.
+- **Settings → Cast**: keep receivers running in the background (and starting with the TV), open
+  on cast, the name on the network, and the AirPlay options (code, take over, video quality,
+  music, mirroring resolution and frame rate, H.265, overscan).
+- The AirPlay receiver is OpenAir (android-airplay-server and UxPlay), GPL-3.0, so the app is now
+  GPL-3.0.
+- Android TV only: the phone, Mac, iPhone and Windows apps stay on 1.9.
+
+---
+
 ## 1.9 — 2026-12-13
 
 **Subtitle sync works in any subtitle language, and corrects frame-rate drift.**
