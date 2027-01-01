@@ -8,6 +8,17 @@ Dates are the day the build was cut.
 
 ---
 
+## 1.12 — 2027-01-01
+
+**Choose how many sources are tried.**
+
+- **Settings → Sources → Sources to try when you press play**: 1, 3, 6, 10, 15 or all. The player
+  stops there and says the title is not available. Six stays the default, as before. Fewer gives up
+  sooner on a missing title, more looks further. The player's source list still has every source.
+- Android TV only: the phone, Mac, iPhone and Windows apps are not part of this release.
+
+---
+
 ## 1.11 — 2026-12-20
 
 **Up next waits for OK, and the next episode starts when this one ends.**
